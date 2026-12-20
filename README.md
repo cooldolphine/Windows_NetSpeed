@@ -1,4 +1,4 @@
-# NetSpeed
+# Windows_NetSpeed
 
 An ultra-lightweight internet speed meter that lives **inside the Windows 10 taskbar**, right next to the system tray.
 
