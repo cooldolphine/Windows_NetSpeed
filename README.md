@@ -17,7 +17,7 @@ No installer, no dependencies, no background services. It is a single small `.ex
 ## Features
 
 - Embedded in the real taskbar. On Windows 10 your app icons never run underneath it.
-- Works on Windows 10 and Windows 11, with an automatic floating fallback if embedding is not possible.
+- Tested on Windows 10. Windows 11 support is experimental and untested, with an automatic floating fallback if embedding is not possible.
 - Very low resource use: well under 1% CPU and roughly 10-15 MB RAM.
 - Matches your light or dark theme, with an optional custom background color.
 - DPI-aware, so the text stays sharp on high-DPI screens.
@@ -48,7 +48,7 @@ The meter appears just left of the system tray. Right-click it for:
 
 ### If the meter is invisible on Windows 11
 
-Windows 11 changes its taskbar between updates, so embedding may not work on every build. Double-click **`mode-float.bat`** to switch to floating mode without needing to see the meter. Use **`mode-embedded.bat`** to switch back.
+Windows 11 support is experimental: it has not been tested on a real Windows 11 PC, and Windows 11 changes its taskbar between updates, so embedding may not work on every build. Double-click **`mode-float.bat`** to switch to floating mode without needing to see the meter. Use **`mode-embedded.bat`** to switch back.
 
 Settings are stored in `%APPDATA%\netspeed.txt`.
 
